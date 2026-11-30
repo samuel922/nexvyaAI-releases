@@ -18,7 +18,11 @@ Not sure which Mac you have? Apple menu → **About This Mac** → look for "Chi
 
 The app is not yet signed with a paid Apple or Microsoft certificate, so your computer asks before opening it the first time.
 
-**Mac:** open the `.dmg` and drag nexvyaAI into Applications. In Applications, **right-click nexvyaAI → Open → Open**. If macOS still refuses, go to **System Settings → Privacy & Security** and click **Open Anyway**.
+**Mac:**
+1. Open the `.dmg` and drag **nexvyaAI** into **Applications**.
+2. Open nexvyaAI from Applications. macOS says *"Apple could not verify nexvyaAI is free of malware"*. Click **Done**; don't move it to the Trash.
+3. Open **System Settings → Privacy & Security**, scroll down to **Security**, and click **Open Anyway** next to *"nexvyaAI" was blocked*.
+4. Click **Open Anyway** again and enter your Mac password. You only need to do this once.
 
 **Windows:** run the installer. If you see "Windows protected your PC", click **More info → Run anyway**.
 
